@@ -1,0 +1,36 @@
+## DEVICE ##
+
+Model-Nr:   iPhone 11
+Dev-Name:   iPhone
+Hardware:   n104ap, MWLY2
+Product:    iPhone12,1
+Software:   18.3.2
+Build-Nr:   22D82
+Language:   fr-FR
+Serialnr:   DX3D53XUN73C
+MLB-snr:    F3X0307083ML73XF
+Wifi MAC:   20:69:80:cd:6e:1a
+BT-MAC:     20:69:80:de:a4:e9
+Capacity:   64.00 GB
+Free Space: 44.48 GB
+UDID :      00008030-000E6CA42E60402E
+ECID :      4060102082445358
+IMEI :      356809111338236
+IMEI2:      356809111463851
+
+## SIM-Info ##
+
+ICCID:  8933130002071764941
+IMSI:   208253007176494
+MCC:    208
+MNC:    25
+Slot:   kOne
+
+## Installed Apps (by user) ## 
+
+app name            	bundle id               	 sharing
+
+Instagram           	com.burbn.instagram     	 [no]
+LinkedIn            	com.linkedin.LinkedIn   	 [no]
+Proton Mail         	ch.protonmail.protonmail	 [no]
+‎WhatsApp           	net.whatsapp.WhatsApp   	 [no]

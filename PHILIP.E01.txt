@@ -1,0 +1,50 @@
+﻿Created By AccessData® FTK® Imager 3.1.1.8 
+
+Case Information: 
+Acquired using: ADI3.1.1.8
+Case Number: PHILIP
+Evidence Number:  
+Unique Description: 
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for Z:\DD\PHILIP:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 6,527
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 104,857,600
+[Physical Drive Information]
+ Drive Model: VBOX HARDDISK
+ Drive Serial Number: VBd7a46fb0-6f8f4d21
+ Drive Interface Type: IDE
+ Removable drive: False
+ Source data size: 51200 MB
+ Sector count:    104857600
+[Computed Hashes]
+ MD5 checksum:    47361484c876f406ec13241742ac9e9a
+ SHA1 checksum:   04a3d6535e18aa30fad6ad53f35d78eeaf9bda87
+
+Image Information:
+ Acquisition started:   Mon Oct 13 15:49:22 2025
+ Acquisition finished:  Mon Oct 13 16:14:21 2025
+ Segment list:
+  Z:\DD\PHILIP.E01
+  Z:\DD\PHILIP.E02
+  Z:\DD\PHILIP.E03
+  Z:\DD\PHILIP.E04
+  Z:\DD\PHILIP.E05
+  Z:\DD\PHILIP.E06
+  Z:\DD\PHILIP.E07
+  Z:\DD\PHILIP.E08
+  Z:\DD\PHILIP.E09
+  Z:\DD\PHILIP.E10
+  Z:\DD\PHILIP.E11
+  Z:\DD\PHILIP.E12

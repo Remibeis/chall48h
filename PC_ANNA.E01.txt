@@ -1,0 +1,48 @@
+﻿Created By AccessData® FTK® Imager 3.1.1.8 
+
+Case Information: 
+Acquired using: ADI3.1.1.8
+Case Number: PC_ANNA
+Evidence Number:  
+Unique Description: 
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for D:\ANNA\PC\PC_ANNA:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 3 111
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 49 990 976
+[Physical Drive Information]
+ Drive Model: VBOX HARDDISK
+ Drive Serial Number: VB2f4f7de6-ebc288fe
+ Drive Interface Type: IDE
+ Removable drive: False
+ Source data size: 24409 MB
+ Sector count:    49990976
+[Computed Hashes]
+ MD5 checksum:    0527a9644a3581a7aaee9af1009933cb
+ SHA1 checksum:   5e9e724d4e68b319148b0782d4f3379a1180073c
+
+Image Information:
+ Acquisition started:   Mon Oct 13 12:00:41 2025
+ Acquisition finished:  Mon Oct 13 12:29:52 2025
+ Segment list:
+  D:\ANNA\PC\PC_ANNA.E01
+  D:\ANNA\PC\PC_ANNA.E02
+  D:\ANNA\PC\PC_ANNA.E03
+  D:\ANNA\PC\PC_ANNA.E04
+  D:\ANNA\PC\PC_ANNA.E05
+  D:\ANNA\PC\PC_ANNA.E06
+  D:\ANNA\PC\PC_ANNA.E07
+  D:\ANNA\PC\PC_ANNA.E08
+  D:\ANNA\PC\PC_ANNA.E09
+  D:\ANNA\PC\PC_ANNA.E10
