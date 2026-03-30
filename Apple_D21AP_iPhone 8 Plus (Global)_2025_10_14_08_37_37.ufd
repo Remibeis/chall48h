@@ -1,0 +1,41 @@
+[DeviceInfo]
+IMEI1=353013092974910
+IMEI2= 
+Model=iPhone10,2
+OS=16.7.11
+Vendor=Apple
+
+[Dumps]
+FileDump=Apple_D21AP_iPhone 8 Plus (Global)_2025_10_14_08_37_37.zip
+
+[ExtractionStatus]
+ExtractionStatus=Success
+
+[FileDump]
+Type=ZIPfolder
+ZIPLogicalPath=iPhoneDump
+
+[General]
+AcquisitionTool=UFADE
+BackupPassword=12345
+ConnectionType=Cable No. 210 or Original Cable
+Date=14/10/2025 08:36:34 (+2)
+Device=IPHONE
+EndTime=14/10/2025 08:37:45 (+2)
+ExtractionNameFromXML=File System
+ExtractionType=AdvancedLogical
+FullName=D21AP iPhone 8 Plus (Global)
+GUID=8f5f49c0b5238158c4ec33a10407d2020923c94d
+InternalBuild=
+IsEncrypted=True
+IsEncryptedBySystem=True
+MachineName=
+Model=D21AP iPhone 8 Plus (Global)
+UfdVer=1.2
+UnitId=
+UserName=
+Vendor=Apple
+Version=other
+
+[SHA256]
+Apple_D21AP_iPhone 8 Plus (Global)_2025_10_14_08_37_37.zip=7C8B8C9608BE1568200775B0F56147661CD24091928D8331EF95974218382D90
